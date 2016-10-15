@@ -23,7 +23,7 @@
 
 
 Example
-`var s = "test";\n
- s.len = 4;\n
- var t =s.len;`
+`var s = "test";'
+'s.len = 4;'
+'var t =s.len;`
 
