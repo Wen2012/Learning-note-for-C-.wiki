@@ -1,5 +1,6 @@
 # Object 
 * javascript's fundamental datatype. 
+* a collection of properties or named values
 * a composite value: aggregates multiple values, (primitive or other objects)
 * store and retrieve these values by their names
 * an unordered collection of properties
@@ -18,5 +19,11 @@
 ***
 
 #method 
-*When the value of a property is a function, we call it a method.
+* When the value of a property is a function, we call it a method.
+
+
+
+`var s = "test";
+ s.len = 4;
+ var t =s.len;`
 
