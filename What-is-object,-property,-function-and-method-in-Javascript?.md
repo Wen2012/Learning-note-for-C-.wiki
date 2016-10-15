@@ -22,8 +22,8 @@
 * When the value of a property is a function, we call it a method.
 
 
-
-`var s = "test";
- s.len = 4;
+Example
+`var s = "test";/n
+ s.len = 4;/n
  var t =s.len;`
 
