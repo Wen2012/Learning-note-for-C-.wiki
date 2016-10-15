@@ -24,6 +24,6 @@
 
 Example
 `var s = "test";`
-'s.len = 4;`
-'var t =s.len;`
+`s.len = 4;`
+`var t =s.len;`
 
