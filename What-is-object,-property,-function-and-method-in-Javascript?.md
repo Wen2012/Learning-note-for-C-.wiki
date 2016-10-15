@@ -1,4 +1,5 @@
-# Object is javascript's fundamental datatype. 
+# Object 
+* javascript's fundamental datatype. 
 * a composite value: aggregates multiple values, (primitive or other objects)
 * store and retrieve these values by their names
 * an unordered collection of properties
